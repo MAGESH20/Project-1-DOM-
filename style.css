@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 10px;
+}
+body{
+    background-color: rgb(115, 115, 197);
+    font-family: 'open Sans',sans-serif;
+}
+p{
+    font-size:1.6rem ;
+    line-height: 1.5;
+}
+.container {
+    max-width: 900px;
+    margin:0 ;
+    padding: 0 20px;
+    display: flex;
+    justify-content:center;
+    align-items:center ;
+    height: 100vh;
+}
+.quiz-box{
+    width: 600px;
+    margin:0 auto ;
+    background-color:rgb(179, 120, 120);
+    padding: 10px 50px 50px 50px;
+    border: 3px solid black;
+    border-radius: 5px;
+}
+.quiz-box h1{
+    background-color:rgb(173, 133, 31) ;
+   font-size: 4rem;
+   text-align: center;
+   color: white;
+   margin-bottom: 2rem;
+   padding: 10px 0 ;
+   width: 100%;
+   border-radius: 3px;
+
+}
+.quiz-header{
+    display: flex;
+    justify-content:space-between ;
+     align-items: center;
+}
+.quiz-header #progress{
+    color: rgb(20, 19, 20);
+    font-size: 1.6rrem;
+    font-weight: 700;
+
+}
+.quiz-header #count-down{
+    
+    font-weight:700 ;
+    background-color: rgb(176, 201, 238);
+    padding: 5px;
+    margin: 1px;
+    color: rgb(179, 95, 95);
+    border-radius: 5px;
+}
+.quiz-box #question{
+    font-size: 1.8rem;
+
+}
+.buttons{
+    margin: 1.5rem 0 4rem 0;
+}
+.btn{
+    text-align: left;
+    background-color: rgb(17, 236, 236);
+    width: 100%;
+    font-size: 1.8rem;
+    color: rgb(0, 0, 0);
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 7px 0;
+    padding: 1rem;
+    outline:none;
+}
